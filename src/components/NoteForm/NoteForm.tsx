@@ -25,7 +25,7 @@ const validationSchema = Yup.object({
 });
 
 export default function NoteForm({ onSubmit, onCancel }: NoteFormProps) {
-  const formik = useFormik<CreateNoteData>({
+  const formik = useFormik<NewNote>({
     initialValues: {
       title: '',
       content: '',
